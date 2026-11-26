@@ -122,58 +122,116 @@ Current Target: Data Analyst / Business Intelligence / Applied AI Internships & 
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <h3>🛡️ <a href="https://github.com/piyushT3003/Guardian-Payment-Safety">Guardian — Payment Safety</a></h3>
-        <p><strong>Razorpay AI Buildathon — Open Track</strong></p>
+        <h3>🌊 <a href="https://github.com/piyushT3003/Aquasense-AI-Flood-Risk-Prediction">AquaSense — Flood Risk Prediction</a></h3>
+        <p><strong>Capstone Team Project · Bengaluru</strong></p>
       </div>
-      <p>AI-powered payment behavior safety layer protecting elderly and vulnerable customers against scam sequences using behavioral anomaly detection, explainable risk scoring, and human-in-the-loop review.</p>
+      <p>48-hour flood-risk prediction across 18 BBMP corridors in Bengaluru, using XGBoost with TreeSHAP explanations so every risk score can be traced to its drivers.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Anomaly_Detection-FF6F00?style=flat-square" />
-        <img src="https://img.shields.io/badge/Risk_Scoring-4CAF50?style=flat-square" />
+        <img src="https://img.shields.io/badge/XGBoost-EB5424?style=flat-square&logo=xgboost&logoColor=white" />
+        <img src="https://img.shields.io/badge/TreeSHAP-0ea5e9?style=flat-square" />
       </p>
-      <a href="https://github.com/piyushT3003/Guardian-Payment-Safety"><b>Explore Repository &rarr;</b></a>
+      <a href="https://aquasense-ai-flood-risk-prediction.vercel.app/"><b>Live Demo &rarr;</b></a> &nbsp;|&nbsp; <a href="https://github.com/piyushT3003/Aquasense-AI-Flood-Risk-Prediction"><b>Repository &rarr;</b></a>
     </td>
     <td width="50%" valign="top">
       <div align="center">
         <h3>📊 <a href="https://github.com/piyushT3003/Bizlens">BizLens — Enterprise Intelligence</a></h3>
         <p><strong>Deterministic BI + GenAI Narratives</strong></p>
       </div>
-      <p>Enterprise decision-support platform designed on the core principle: <em>Analytics calculates, GenAI explains</em>. Fast aggregations via DuckDB over Parquet files, combined with strict numerical guardrails for Gemini AI.</p>
+      <p>Decision-support platform built on one principle: <em>analytics calculates, GenAI explains</em>. Fast aggregations with DuckDB over Parquet, with Gemini limited to explaining numbers the engine has already computed.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" />
         <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white" />
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       </p>
-      <a href="https://github.com/piyushT3003/Bizlens"><b>Explore Repository &rarr;</b></a>
+      <a href="https://bizlens-sand.vercel.app"><b>Live Demo &rarr;</b></a> &nbsp;|&nbsp; <a href="https://github.com/piyushT3003/Bizlens"><b>Repository &rarr;</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <div align="center">
-        <h3>🌱 <a href="https://github.com/piyushT3003/Carbon_Emisson">Carbon Emissions Analytics</a></h3>
-        <p><strong>Sustainability & ESG Dashboard</strong></p>
+        <h3>🧾 <a href="https://github.com/piyushT3003/SaaS-Revenue-Leakage-Auditor">SaaS Revenue Leakage Auditor</a></h3>
+        <p><strong>B2B SaaS Revenue Assurance</strong></p>
       </div>
-      <p>Interactive environmental impact dashboard tracking enterprise carbon intensity, emission patterns across departments, and executive-ready sustainability metrics.</p>
+      <p>Reconciles billing, contract and usage data through a 4-stage pipeline and flags 8 types of revenue anomalies, so finance teams can see where money is leaking.</p>
       <p>
-        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-        <img src="https://img.shields.io/badge/Data_Modeling-4479A1?style=flat-square" />
-        <img src="https://img.shields.io/badge/ESG_Reporting-2E7D32?style=flat-square" />
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" />
       </p>
-      <a href="https://github.com/piyushT3003/Carbon_Emisson"><b>Explore Repository &rarr;</b></a>
+      <a href="https://github.com/piyushT3003/SaaS-Revenue-Leakage-Auditor"><b>Repository &rarr;</b></a>
     </td>
     <td width="50%" valign="top">
       <div align="center">
-        <h3>🧠 <a href="https://github.com/piyushT3003/Duomind">DuoMind — AI Collaboration</a></h3>
-        <p><strong>Multi-Agent Reasoning Workspace</strong></p>
+        <h3>🛡️ <a href="https://github.com/piyushT3003/guardian">Guardian — Payment Safety</a></h3>
+        <p><strong>Razorpay AI Buildathon — Open Track</strong></p>
       </div>
-      <p>Collaborative multi-model platform exploring consensus, divergence, and structured reasoning between distinct AI models for complex analytical problem-solving.</p>
+      <p>Scores every payment against the customer's own behaviour, holds risky ones for family approval, and gives admins a five-minute window to reverse a mistaken approval. Explainable risk scoring with six signals.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      </p>
+      <a href="https://guardian-amber.vercel.app"><b>Live Demo &rarr;</b></a> &nbsp;|&nbsp; <a href="https://github.com/piyushT3003/guardian"><b>Repository &rarr;</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🧠 <a href="https://github.com/piyushT3003/Duomind">DuoMind — Decision Intelligence</a></h3>
+        <p><strong>Team XYNOVA · GATEWAYS 2026</strong></p>
+      </div>
+      <p>Personal decision-intelligence app with a Decision Twin and Monte Carlo simulation to compare choices under uncertainty. Team project; my part was frontend planning and UI/UX design.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/Multi--Agent-9C27B0?style=flat-square" />
-        <img src="https://img.shields.io/badge/GenAI-FF4081?style=flat-square" />
+        <img src="https://img.shields.io/badge/Monte_Carlo-9C27B0?style=flat-square" />
+        <img src="https://img.shields.io/badge/UI/UX-FF4081?style=flat-square" />
       </p>
-      <a href="https://github.com/piyushT3003/Duomind"><b>Explore Repository &rarr;</b></a>
+      <a href="https://duomind-liart.vercel.app/"><b>Live Demo &rarr;</b></a> &nbsp;|&nbsp; <a href="https://github.com/piyushT3003/Duomind"><b>Repository &rarr;</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🔬 <a href="https://github.com/piyushT3003/GenVsDisc-Lab">GenVsDisc Lab</a></h3>
+        <p><strong>Generative vs Discriminative Models</strong></p>
+      </div>
+      <p>Side-by-side comparison of a CNN classifier and a Conditional VAE on handwritten digits, showing how discriminative and generative models behave on the same data.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/CNN_%2B_CVAE-8E24AA?style=flat-square" />
+      </p>
+      <a href="https://gen-vs-disc-lab.vercel.app/"><b>Live Demo &rarr;</b></a> &nbsp;|&nbsp; <a href="https://github.com/piyushT3003/GenVsDisc-Lab"><b>Repository &rarr;</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🔎 <a href="https://github.com/piyushT3003/Github-Repo-Explainer">GitHub Repo Explainer</a></h3>
+        <p><strong>Local GenAI · No API Keys</strong></p>
+      </div>
+      <p>Explains any GitHub repository with a locally run LLM (Ollama, Qwen 2.5), so code never leaves your machine. FastAPI backend with a Streamlit interface.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      </p>
+      <a href="https://github.com/piyushT3003/Github-Repo-Explainer"><b>Repository &rarr;</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🌱 <a href="https://github.com/piyushT3003/Carbon_Emisson">Carbon Control — Emissions Analytics</a></h3>
+        <p><strong>1M1B Internship Team Project</strong></p>
+      </div>
+      <p>Carbon emissions analytics project from my 1M1B internship. My part was the data side: sourcing from Kaggle, cleaning, filtering and structuring the dataset the team built on.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Data_Cleaning-4479A1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" />
+        <img src="https://img.shields.io/badge/ESG-2E7D32?style=flat-square" />
+      </p>
+      <a href="https://github.com/piyushT3003/Carbon_Emisson"><b>Repository &rarr;</b></a>
     </td>
   </tr>
 </table>
