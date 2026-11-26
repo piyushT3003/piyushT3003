@@ -123,7 +123,7 @@ Current Target: Data Analyst / Business Intelligence / Applied AI Internships & 
     <td width="50%" valign="top">
       <div align="center">
         <h3>🌊 <a href="https://github.com/piyushT3003/Aquasense-AI-Flood-Risk-Prediction">AquaSense — Flood Risk Prediction</a></h3>
-        <p><strong>Capstone Team Project · Bengaluru</strong></p>
+        <p><strong>Capstone Project · Bengaluru</strong></p>
       </div>
       <p>48-hour flood-risk prediction across 18 BBMP corridors in Bengaluru, using XGBoost with TreeSHAP explanations so every risk score can be traced to its drivers.</p>
       <p>
