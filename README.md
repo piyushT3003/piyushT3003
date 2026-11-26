@@ -161,7 +161,7 @@ Current Target: Data Analyst / Business Intelligence / Applied AI Internships & 
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" />
       </p>
-      <a href="https://github.com/piyushT3003/SaaS-Revenue-Leakage-Auditor"><b>Repository &rarr;</b></a>
+      <a href="https://saas-revenue-leakage-auditor.vercel.app"><b>Live Demo &rarr;</b></a> &nbsp;|&nbsp; <a href="https://github.com/piyushT3003/SaaS-Revenue-Leakage-Auditor"><b>Repository &rarr;</b></a>
     </td>
     <td width="50%" valign="top">
       <div align="center">
