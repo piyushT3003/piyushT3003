@@ -69,11 +69,12 @@ function render(d) {
   cells.sort((a, b) => depth(b) - depth(a));
   const pal = t => t <= 0 ? '#1d1b33' : t < 0.25 ? '#4c1d95' : t < 0.5 ? '#7c3aed' : t < 0.75 ? '#a78bfa' : '#22d3ee';
   for (const { wi, di, c } of cells) {
-    const t = c / max, h = c ? -(0.03 + t * 0.42) : -0.006;
+    const t = Math.sqrt(c / max), h = -(0.03 + t * 0.4);
     const ax = x0 + wi * cell, az = z0 + di * cell, bx = ax + bw, bz = az + bw;
     const col = pal(t);
     const quad = { x0: [[ax, az], [ax, bz]], x1: [[bx, az], [bx, bz]], z0: [[ax, az], [bx, az]], z1: [[ax, bz], [bx, bz]] };
     let g = '';
+    if (!c) { body += `<polygon points="${pt(ax, 0, az)} ${pt(bx, 0, az)} ${pt(bx, 0, bz)} ${pt(ax, 0, bz)}" fill="${C.violet}" fill-opacity="0.08"/>`; continue; }
     sides.forEach((sd, n) => { const [[p1, q1], [p2, q2]] = quad[sd]; g += `<polygon points="${pt(p1, 0, q1)} ${pt(p2, 0, q2)} ${pt(p2, h, q2)} ${pt(p1, h, q1)}" fill="${col}" fill-opacity="${n ? 0.45 : 0.7}"/>`; });
     g += `<polygon class="wave" style="animation-delay:${r1(wi * 0.06 + 1.6)}s" points="${pt(ax, h, az)} ${pt(bx, h, az)} ${pt(bx, h, bz)} ${pt(ax, h, bz)}" fill="${col}" stroke="#fff" stroke-opacity="${c ? 0.25 : 0.04}" stroke-width="0.5"/>`;
     body += `<g class="rise" style="animation-delay:${r1(wi * 0.025)}s">${g}</g>`;
@@ -84,7 +85,10 @@ function render(d) {
   body += `<text class="in mono" x="${X}" y="62" font-size="12" fill="${C.amber}" letter-spacing="2">// LAST 12 MONTHS</text>
 <text class="in" x="${X - 3}" y="132" font-size="68" font-weight="800" fill="url(#num)" letter-spacing="-2.5">${d.total.toLocaleString('en-IN')}</text>
 <text class="in" x="${X}" y="160" font-size="15" fill="${C.sub}">contributions on GitHub</text>`;
-  const stats = [['Commits', d.commits, C.violet], ['Public repos', d.repos, C.cyan], ['Stars earned', d.stars, C.amber], ['Pull requests', d.prs, C.pink]];
+  const days = d.weeks.flat();
+  let best = 0, cur = 0; for (const c of days) { cur = c ? cur + 1 : 0; best = Math.max(best, cur); }
+  const active = days.filter(c => c > 0).length;
+  const stats = [['Commits', d.commits, C.violet], ['Public repos', d.repos, C.cyan], ['Active days', active, C.amber], ['Longest streak', best, C.pink]];
   stats.forEach(([l, v, col], i) => {
     const x = X + (i % 2) * 170, y = 200 + Math.floor(i / 2) * 70;
     body += `<g class="in" style="animation-delay:${0.2 + i * 0.1}s"><rect x="${x}" y="${y}" width="156" height="58" rx="14" fill="#fff" fill-opacity="0.03" stroke="${col}" stroke-opacity="0.3"/>
@@ -94,7 +98,7 @@ function render(d) {
   // languages bar
   const top = d.langs.slice(0, 5), tot = top.reduce((s, l) => s + l.size, 0) || 1;
   let lx = X; const lw = 326, ly = 358;
-  body += `<text class="in mono" x="${X}" y="${ly - 10}" font-size="10.5" fill="${C.dim}" letter-spacing="1.5">TOP LANGUAGES</text><g class="bar">`;
+  body += `<text class="in mono" x="${X}" y="${ly - 10}" font-size="10.5" fill="${C.dim}" letter-spacing="1.5">TOP LANGUAGES · BY CODE SIZE</text><g class="bar">`;
   top.forEach(l => { const w = Math.max(2, lw * l.size / tot); body += `<rect x="${r1(lx)}" y="${ly}" width="${r1(w)}" height="9" fill="${l.color}"/>`; lx += w; });
   body += `</g><rect x="${X}" y="${ly}" width="${lw}" height="9" rx="4.5" fill="none" stroke="#000" stroke-opacity="0.3"/>`;
   let gx = X;
