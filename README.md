@@ -72,7 +72,3 @@
 <br/>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" /></picture>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=piyushT3003&style=flat-square&color=7c3aed&label=profile+views" alt="Profile views" />
-</p>
