@@ -58,8 +58,9 @@
 <img src="./assets/h-stats.svg" width="100%" alt="04 — GitHub Activity" />
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=piyushT3003&show_icons=true&hide_border=false&border_radius=18&bg_color=05050a&border_color=2a2546&title_color=a78bfa&text_color=a3a3bd&icon_color=22d3ee&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=piyushT3003&background=05050a&border=2a2546&border_radius=18&ring=a78bfa&fire=f472b6&currStreakNum=f4f4fb&sideNums=f4f4fb&currStreakLabel=a78bfa&sideLabels=a3a3bd&dates=6b6b86&stroke=2a2546" height="180" alt="GitHub streak" />
+  <img src="./assets/stats.svg" width="100%" alt="GitHub contributions, commits, repos, stars and top languages, with a 3D contribution skyline" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=piyushT3003&background=05050a&border=2a2546&border_radius=18&ring=a78bfa&fire=f472b6&currStreakNum=f4f4fb&sideNums=f4f4fb&currStreakLabel=a78bfa&sideLabels=a3a3bd&dates=6b6b86&stroke=2a2546" width="60%" alt="GitHub streak" />
 </div>
 
 <br/>
