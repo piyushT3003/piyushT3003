@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="84" viewBox="0 0 360 84" fill="none" role="img" aria-label="LinkedIn">
 <title>LinkedIn</title>
 <style>
-text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
-.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
+text{font-family:'PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+text[font-weight="800"],text[font-weight="750"]{font-family:'PGrotesk','PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono,text.mono{font-family:'PMono','JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
 .sh{animation:sh 4.5s ease-in-out infinite}@keyframes sh{0%,60%{transform:translateX(-160px) skewX(-20deg)}100%{transform:translateX(480px) skewX(-20deg)}}
 .ar{animation:ar 1.8s ease-in-out infinite}@keyframes ar{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
 .ring{animation:ring 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ring{0%,100%{opacity:.35}50%{opacity:.9}}
@@ -15,7 +16,7 @@ text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica 
 <clipPath id="c"><rect x="4" y="4" width="352" height="68" rx="18"/></clipPath>
 </defs>
 <rect x="4" y="12" width="352" height="68" rx="18" fill="#60a5fa" fill-opacity="0.18"/>
-<rect x="4" y="9" width="352" height="68" rx="18" fill="#000" fill-opacity="0.6"/>
+<rect x="4" y="9" width="352" height="68" rx="18" fill="#000000" fill-opacity="0.6"/>
 <rect x="4" y="4" width="352" height="68" rx="18" fill="url(#b)"/>
 <g clip-path="url(#c)"><rect class="sh" x="0" y="-20" width="110" height="124" fill="url(#g)"/></g>
 <rect x="4.5" y="4.5" width="351" height="67" rx="17.5" stroke="url(#s)" stroke-opacity="0.65"/>

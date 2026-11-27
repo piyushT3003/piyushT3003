@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" fill="none" role="img" aria-label="Let's Connect">
 <title>Let's Connect</title>
 <style>
-text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
-.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
+text{font-family:'PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+text[font-weight="800"],text[font-weight="750"]{font-family:'PGrotesk','PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono,text.mono{font-family:'PMono','JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
 
 .beam{animation:beam 4.5s cubic-bezier(.6,0,.4,1) infinite}
 @keyframes beam{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(646px);opacity:0}}

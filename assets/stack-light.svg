@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" fill="none" role="img" aria-label="Tech stack">
+<title>Tech stack</title>
+<style>
+text{font-family:'PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+text[font-weight="800"],text[font-weight="750"]{font-family:'PGrotesk','PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono,text.mono{font-family:'PMono','JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
+
+.key{animation:key 5.6s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes key{0%,100%{transform:translateY(0)}12%{transform:translateY(-7px)}24%{transform:translateY(0)}}
+.lab{animation:lab 3s ease-in-out infinite}@keyframes lab{0%,100%{opacity:.75}50%{opacity:1}}
+.dot{animation:dot 2.8s ease-in-out infinite}@keyframes dot{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f0fb"/></linearGradient>
+<linearGradient id="hl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><g class="lab" style="animation-delay:-0s"><rect x="0" y="35" width="4" height="26" rx="2" fill="#d97706"/>
+<text x="18" y="53" class="mono" font-size="12.5" font-weight="700" fill="#d97706" letter-spacing="1.6">BI &amp; ANALYTICS</text></g><g class="key" style="animation-delay:0s">
+<rect x="200" y="31" width="111" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="200" y="27" width="111" height="44" rx="12" fill="#F2C811" fill-opacity="0.14"/>
+<rect x="200" y="22" width="111" height="44" rx="12" fill="url(#top)" stroke="#F2C811" stroke-opacity="0.38"/>
+<rect x="210" y="22.6" width="91" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="218" cy="44" r="4.5" fill="#F2C811" style="animation-delay:-0s"/>
+<circle cx="218" cy="44" r="9" fill="#F2C811" fill-opacity="0.12"/>
+<text x="232" y="49" font-size="14" font-weight="600" fill="#1f1d33">Power BI</text></g><g class="key" style="animation-delay:0.2s">
+<rect x="323" y="31" width="102.8" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="323" y="27" width="102.8" height="44" rx="12" fill="#E97627" fill-opacity="0.14"/>
+<rect x="323" y="22" width="102.8" height="44" rx="12" fill="url(#top)" stroke="#E97627" stroke-opacity="0.38"/>
+<rect x="333" y="22.6" width="82.8" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="341" cy="44" r="4.5" fill="#E97627" style="animation-delay:-0.2s"/>
+<circle cx="341" cy="44" r="9" fill="#E97627" fill-opacity="0.12"/>
+<text x="355" y="49" font-size="14" font-weight="600" fill="#1f1d33">Tableau</text></g><g class="key" style="animation-delay:0.3s">
+<rect x="437.8" y="31" width="86.6" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="437.8" y="27" width="86.6" height="44" rx="12" fill="#21A366" fill-opacity="0.14"/>
+<rect x="437.8" y="22" width="86.6" height="44" rx="12" fill="url(#top)" stroke="#21A366" stroke-opacity="0.38"/>
+<rect x="447.8" y="22.6" width="66.6" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="455.8" cy="44" r="4.5" fill="#21A366" style="animation-delay:-0.3s"/>
+<circle cx="455.8" cy="44" r="9" fill="#21A366" fill-opacity="0.12"/>
+<text x="469.8" y="49" font-size="14" font-weight="600" fill="#1f1d33">Excel</text></g><g class="key" style="animation-delay:0.5s">
+<rect x="536.4" y="31" width="135.3" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="536.4" y="27" width="135.3" height="44" rx="12" fill="#2B88D8" fill-opacity="0.14"/>
+<rect x="536.4" y="22" width="135.3" height="44" rx="12" fill="url(#top)" stroke="#2B88D8" stroke-opacity="0.38"/>
+<rect x="546.4" y="22.6" width="115.30000000000001" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="554.4" cy="44" r="4.5" fill="#2B88D8" style="animation-delay:-0.5s"/>
+<circle cx="554.4" cy="44" r="9" fill="#2B88D8" fill-opacity="0.12"/>
+<text x="568.4" y="49" font-size="14" font-weight="600" fill="#1f1d33">Power Query</text></g><g class="key" style="animation-delay:0.6s">
+<rect x="683.7" y="31" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="683.7" y="27" width="94.7" height="44" rx="12" fill="#FFF000" fill-opacity="0.14"/>
+<rect x="683.7" y="22" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#FFF000" stroke-opacity="0.38"/>
+<rect x="693.7" y="22.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="701.7" cy="44" r="4.5" fill="#FFF000" style="animation-delay:-0.6s"/>
+<circle cx="701.7" cy="44" r="9" fill="#FFF000" fill-opacity="0.12"/>
+<text x="715.7" y="49" font-size="14" font-weight="600" fill="#1f1d33">DuckDB</text></g><g class="lab" style="animation-delay:-0.7s"><rect x="0" y="113" width="4" height="26" rx="2" fill="#7c3aed"/>
+<text x="18" y="131" class="mono" font-size="12.5" font-weight="700" fill="#7c3aed" letter-spacing="1.6">AI · ML · GENAI</text></g><g class="key" style="animation-delay:0.4s">
+<rect x="200" y="109" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="200" y="105" width="94.7" height="44" rx="12" fill="#4B8BBE" fill-opacity="0.14"/>
+<rect x="200" y="100" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#4B8BBE" stroke-opacity="0.38"/>
+<rect x="210" y="100.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="218" cy="122" r="4.5" fill="#4B8BBE" style="animation-delay:-0.4s"/>
+<circle cx="218" cy="122" r="9" fill="#4B8BBE" fill-opacity="0.12"/>
+<text x="232" y="127" font-size="14" font-weight="600" fill="#1f1d33">Python</text></g><g class="key" style="animation-delay:0.5s">
+<rect x="306.7" y="109" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="306.7" y="105" width="94.7" height="44" rx="12" fill="#a78bfa" fill-opacity="0.14"/>
+<rect x="306.7" y="100" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#a78bfa" stroke-opacity="0.38"/>
+<rect x="316.7" y="100.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="324.7" cy="122" r="4.5" fill="#a78bfa" style="animation-delay:-0.5s"/>
+<circle cx="324.7" cy="122" r="9" fill="#a78bfa" fill-opacity="0.12"/>
+<text x="338.7" y="127" font-size="14" font-weight="600" fill="#1f1d33">Pandas</text></g><g class="key" style="animation-delay:0.7s">
+<rect x="413.4" y="109" width="86.6" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="413.4" y="105" width="86.6" height="44" rx="12" fill="#4DABCF" fill-opacity="0.14"/>
+<rect x="413.4" y="100" width="86.6" height="44" rx="12" fill="url(#top)" stroke="#4DABCF" stroke-opacity="0.38"/>
+<rect x="423.4" y="100.6" width="66.6" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="431.4" cy="122" r="4.5" fill="#4DABCF" style="animation-delay:-0.7s"/>
+<circle cx="431.4" cy="122" r="9" fill="#4DABCF" fill-opacity="0.12"/>
+<text x="445.4" y="127" font-size="14" font-weight="600" fill="#1f1d33">NumPy</text></g><g class="key" style="animation-delay:0.8s">
+<rect x="512" y="109" width="143.4" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="512" y="105" width="143.4" height="44" rx="12" fill="#F7931E" fill-opacity="0.14"/>
+<rect x="512" y="100" width="143.4" height="44" rx="12" fill="url(#top)" stroke="#F7931E" stroke-opacity="0.38"/>
+<rect x="522" y="100.6" width="123.4" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="530" cy="122" r="4.5" fill="#F7931E" style="animation-delay:-0.8s"/>
+<circle cx="530" cy="122" r="9" fill="#F7931E" fill-opacity="0.12"/>
+<text x="544" y="127" font-size="14" font-weight="600" fill="#1f1d33">Scikit-learn</text></g><g class="key" style="animation-delay:1s">
+<rect x="667.4" y="109" width="102.8" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="667.4" y="105" width="102.8" height="44" rx="12" fill="#EB5424" fill-opacity="0.14"/>
+<rect x="667.4" y="100" width="102.8" height="44" rx="12" fill="url(#top)" stroke="#EB5424" stroke-opacity="0.38"/>
+<rect x="677.4" y="100.6" width="82.8" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="685.4" cy="122" r="4.5" fill="#EB5424" style="animation-delay:-1s"/>
+<circle cx="685.4" cy="122" r="9" fill="#EB5424" fill-opacity="0.12"/>
+<text x="699.4" y="127" font-size="14" font-weight="600" fill="#1f1d33">XGBoost</text></g><g class="key" style="animation-delay:1.2s">
+<rect x="782.1999999999999" y="109" width="127.2" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="782.1999999999999" y="105" width="127.2" height="44" rx="12" fill="#8AB4F8" fill-opacity="0.14"/>
+<rect x="782.1999999999999" y="100" width="127.2" height="44" rx="12" fill="url(#top)" stroke="#8AB4F8" stroke-opacity="0.38"/>
+<rect x="792.1999999999999" y="100.6" width="107.2" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="800.1999999999999" cy="122" r="4.5" fill="#8AB4F8" style="animation-delay:-1.2s"/>
+<circle cx="800.1999999999999" cy="122" r="9" fill="#8AB4F8" fill-opacity="0.12"/>
+<text x="814.1999999999999" y="127" font-size="14" font-weight="600" fill="#1f1d33">Gemini API</text></g><g class="key" style="animation-delay:1.3s">
+<rect x="921.3999999999999" y="109" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="921.3999999999999" y="105" width="94.7" height="44" rx="12" fill="#13121f" fill-opacity="0.14"/>
+<rect x="921.3999999999999" y="100" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#13121f" stroke-opacity="0.38"/>
+<rect x="931.3999999999999" y="100.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="939.3999999999999" cy="122" r="4.5" fill="#13121f" style="animation-delay:-1.3s"/>
+<circle cx="939.3999999999999" cy="122" r="9" fill="#13121f" fill-opacity="0.12"/>
+<text x="953.3999999999999" y="127" font-size="14" font-weight="600" fill="#1f1d33">Ollama</text></g><g class="lab" style="animation-delay:-1.4s"><rect x="0" y="191" width="4" height="26" rx="2" fill="#0891b2"/>
+<text x="18" y="209" class="mono" font-size="12.5" font-weight="700" fill="#0891b2" letter-spacing="1.6">DATA &amp; BACKEND</text></g><g class="key" style="animation-delay:0.7s">
+<rect x="200" y="187" width="70.4" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="200" y="183" width="70.4" height="44" rx="12" fill="#22d3ee" fill-opacity="0.14"/>
+<rect x="200" y="178" width="70.4" height="44" rx="12" fill="url(#top)" stroke="#22d3ee" stroke-opacity="0.38"/>
+<rect x="210" y="178.6" width="50.400000000000006" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="218" cy="200" r="4.5" fill="#22d3ee" style="animation-delay:-0.7s"/>
+<circle cx="218" cy="200" r="9" fill="#22d3ee" fill-opacity="0.12"/>
+<text x="232" y="205" font-size="14" font-weight="600" fill="#1f1d33">SQL</text></g><g class="key" style="animation-delay:0.9s">
+<rect x="282.4" y="187" width="127.2" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="282.4" y="183" width="127.2" height="44" rx="12" fill="#6A9FD8" fill-opacity="0.14"/>
+<rect x="282.4" y="178" width="127.2" height="44" rx="12" fill="url(#top)" stroke="#6A9FD8" stroke-opacity="0.38"/>
+<rect x="292.4" y="178.6" width="107.2" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="300.4" cy="200" r="4.5" fill="#6A9FD8" style="animation-delay:-0.9s"/>
+<circle cx="300.4" cy="200" r="9" fill="#6A9FD8" fill-opacity="0.12"/>
+<text x="314.4" y="205" font-size="14" font-weight="600" fill="#1f1d33">PostgreSQL</text></g><g class="key" style="animation-delay:1s">
+<rect x="421.59999999999997" y="187" width="86.6" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="421.59999999999997" y="183" width="86.6" height="44" rx="12" fill="#00A0C6" fill-opacity="0.14"/>
+<rect x="421.59999999999997" y="178" width="86.6" height="44" rx="12" fill="url(#top)" stroke="#00A0C6" stroke-opacity="0.38"/>
+<rect x="431.59999999999997" y="178.6" width="66.6" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="439.59999999999997" cy="200" r="4.5" fill="#00A0C6" style="animation-delay:-1s"/>
+<circle cx="439.59999999999997" cy="200" r="9" fill="#00A0C6" fill-opacity="0.12"/>
+<text x="453.59999999999997" y="205" font-size="14" font-weight="600" fill="#1f1d33">MySQL</text></g><g class="key" style="animation-delay:1.2s">
+<rect x="520.1999999999999" y="187" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="520.1999999999999" y="183" width="94.7" height="44" rx="12" fill="#7FB3D5" fill-opacity="0.14"/>
+<rect x="520.1999999999999" y="178" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#7FB3D5" stroke-opacity="0.38"/>
+<rect x="530.1999999999999" y="178.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="538.1999999999999" cy="200" r="4.5" fill="#7FB3D5" style="animation-delay:-1.2s"/>
+<circle cx="538.1999999999999" cy="200" r="9" fill="#7FB3D5" fill-opacity="0.12"/>
+<text x="552.1999999999999" y="205" font-size="14" font-weight="600" fill="#1f1d33">SQLite</text></g><g class="key" style="animation-delay:1.3s">
+<rect x="626.9" y="187" width="102.8" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="626.9" y="183" width="102.8" height="44" rx="12" fill="#05998B" fill-opacity="0.14"/>
+<rect x="626.9" y="178" width="102.8" height="44" rx="12" fill="url(#top)" stroke="#05998B" stroke-opacity="0.38"/>
+<rect x="636.9" y="178.6" width="82.8" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="644.9" cy="200" r="4.5" fill="#05998B" style="animation-delay:-1.3s"/>
+<circle cx="644.9" cy="200" r="9" fill="#05998B" fill-opacity="0.12"/>
+<text x="658.9" y="205" font-size="14" font-weight="600" fill="#1f1d33">FastAPI</text></g><g class="key" style="animation-delay:1.5s">
+<rect x="741.6999999999999" y="187" width="86.6" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="741.6999999999999" y="183" width="86.6" height="44" rx="12" fill="#13121f" fill-opacity="0.14"/>
+<rect x="741.6999999999999" y="178" width="86.6" height="44" rx="12" fill="url(#top)" stroke="#13121f" stroke-opacity="0.38"/>
+<rect x="751.6999999999999" y="178.6" width="66.6" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="759.6999999999999" cy="200" r="4.5" fill="#13121f" style="animation-delay:-1.5s"/>
+<circle cx="759.6999999999999" cy="200" r="9" fill="#13121f" fill-opacity="0.12"/>
+<text x="773.6999999999999" y="205" font-size="14" font-weight="600" fill="#1f1d33">Flask</text></g><g class="lab" style="animation-delay:-2.0999999999999996s"><rect x="0" y="269" width="4" height="26" rx="2" fill="#db2777"/>
+<text x="18" y="287" class="mono" font-size="12.5" font-weight="700" fill="#db2777" letter-spacing="1.6">WEB &amp; TOOLING</text></g><g class="key" style="animation-delay:1s">
+<rect x="200" y="265" width="86.6" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="200" y="261" width="86.6" height="44" rx="12" fill="#61DAFB" fill-opacity="0.14"/>
+<rect x="200" y="256" width="86.6" height="44" rx="12" fill="url(#top)" stroke="#61DAFB" stroke-opacity="0.38"/>
+<rect x="210" y="256.6" width="66.6" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="218" cy="278" r="4.5" fill="#61DAFB" style="animation-delay:-1s"/>
+<circle cx="218" cy="278" r="9" fill="#61DAFB" fill-opacity="0.12"/>
+<text x="232" y="283" font-size="14" font-weight="600" fill="#1f1d33">React</text></g><g class="key" style="animation-delay:1.2s">
+<rect x="298.6" y="265" width="127.2" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="298.6" y="261" width="127.2" height="44" rx="12" fill="#3178C6" fill-opacity="0.14"/>
+<rect x="298.6" y="256" width="127.2" height="44" rx="12" fill="url(#top)" stroke="#3178C6" stroke-opacity="0.38"/>
+<rect x="308.6" y="256.6" width="107.2" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="316.6" cy="278" r="4.5" fill="#3178C6" style="animation-delay:-1.2s"/>
+<circle cx="316.6" cy="278" r="9" fill="#3178C6" fill-opacity="0.12"/>
+<text x="330.6" y="283" font-size="14" font-weight="600" fill="#1f1d33">TypeScript</text></g><g class="key" style="animation-delay:1.4s">
+<rect x="437.8" y="265" width="127.2" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="437.8" y="261" width="127.2" height="44" rx="12" fill="#F7DF1E" fill-opacity="0.14"/>
+<rect x="437.8" y="256" width="127.2" height="44" rx="12" fill="url(#top)" stroke="#F7DF1E" stroke-opacity="0.38"/>
+<rect x="447.8" y="256.6" width="107.2" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="455.8" cy="278" r="4.5" fill="#F7DF1E" style="animation-delay:-1.4s"/>
+<circle cx="455.8" cy="278" r="9" fill="#F7DF1E" fill-opacity="0.12"/>
+<text x="469.8" y="283" font-size="14" font-weight="600" fill="#1f1d33">JavaScript</text></g><g class="key" style="animation-delay:1.5s">
+<rect x="577" y="265" width="119.1" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="577" y="261" width="119.1" height="44" rx="12" fill="#FF4B4B" fill-opacity="0.14"/>
+<rect x="577" y="256" width="119.1" height="44" rx="12" fill="url(#top)" stroke="#FF4B4B" stroke-opacity="0.38"/>
+<rect x="587" y="256.6" width="99.1" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="595" cy="278" r="4.5" fill="#FF4B4B" style="animation-delay:-1.5s"/>
+<circle cx="595" cy="278" r="9" fill="#FF4B4B" fill-opacity="0.12"/>
+<text x="609" y="283" font-size="14" font-weight="600" fill="#1f1d33">Streamlit</text></g><g class="key" style="animation-delay:1.7s">
+<rect x="708.1" y="265" width="70.4" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="708.1" y="261" width="70.4" height="44" rx="12" fill="#F05032" fill-opacity="0.14"/>
+<rect x="708.1" y="256" width="70.4" height="44" rx="12" fill="url(#top)" stroke="#F05032" stroke-opacity="0.38"/>
+<rect x="718.1" y="256.6" width="50.400000000000006" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="726.1" cy="278" r="4.5" fill="#F05032" style="animation-delay:-1.7s"/>
+<circle cx="726.1" cy="278" r="9" fill="#F05032" fill-opacity="0.12"/>
+<text x="740.1" y="283" font-size="14" font-weight="600" fill="#1f1d33">Git</text></g><g class="key" style="animation-delay:1.9s">
+<rect x="790.5" y="265" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="790.5" y="261" width="94.7" height="44" rx="12" fill="#2496ED" fill-opacity="0.14"/>
+<rect x="790.5" y="256" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#2496ED" stroke-opacity="0.38"/>
+<rect x="800.5" y="256.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="808.5" cy="278" r="4.5" fill="#2496ED" style="animation-delay:-1.9s"/>
+<circle cx="808.5" cy="278" r="9" fill="#2496ED" fill-opacity="0.12"/>
+<text x="822.5" y="283" font-size="14" font-weight="600" fill="#1f1d33">Docker</text></g><g class="key" style="animation-delay:2s">
+<rect x="897.2" y="265" width="94.7" height="44" rx="12" fill="#3b0764" fill-opacity="0.12"/>
+<rect x="897.2" y="261" width="94.7" height="44" rx="12" fill="#13121f" fill-opacity="0.14"/>
+<rect x="897.2" y="256" width="94.7" height="44" rx="12" fill="url(#top)" stroke="#13121f" stroke-opacity="0.38"/>
+<rect x="907.2" y="256.6" width="74.7" height="1" fill="url(#hl)"/>
+<circle class="dot" cx="915.2" cy="278" r="4.5" fill="#13121f" style="animation-delay:-2s"/>
+<circle cx="915.2" cy="278" r="9" fill="#13121f" fill-opacity="0.12"/>
+<text x="929.2" y="283" font-size="14" font-weight="600" fill="#1f1d33">Vercel</text></g>
+</svg>

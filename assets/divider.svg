@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="30" viewBox="0 0 1200 30" fill="none" role="img" aria-label="divider">
 <title>divider</title>
 <style>
-text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
-.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
+text{font-family:'PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+text[font-weight="800"],text[font-weight="750"]{font-family:'PGrotesk','PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono,text.mono{font-family:'PMono','JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
 .c{animation:c 5s ease-in-out infinite}@keyframes c{0%{transform:translateX(-200px)}100%{transform:translateX(1250px)}}
 .c2{animation:c 5s ease-in-out infinite;animation-delay:-2.5s}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}

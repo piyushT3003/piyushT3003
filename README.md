@@ -1,40 +1,38 @@
-<!-- Hand-built animated SVGs live in ./assets (no external renderers needed for the visuals) -->
+<!-- Every visual here is hand-built: rendered 3D (three.js) and animated SVGs generated from code. Light and dark versions switch with your GitHub theme. -->
 
 <div align="center">
 
-<a href="https://piyush-tandale-portfolio.vercel.app">
-  <img src="./assets/hero.svg" width="100%" alt="Piyush Tandale — Data Analytics, Business Intelligence and Generative AI" />
-</a>
+<a href="https://piyush-tandale-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.webp" /><img src="./assets/hero.webp" width="100%" alt="Piyush Tandale — Data Analytics, Business Intelligence and Generative AI" /></picture></a>
 
 </div>
 
 <br/>
 
-<img src="./assets/h-about.svg" width="100%" alt="01 — About" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-about-light.svg" /><img src="./assets/h-about.svg" width="100%" alt="01 — About" /></picture>
 
-<img src="./assets/about.svg" width="100%" alt="Final-year BCA (AI &amp; ML) student at Alliance University, Bengaluru, working where data analytics meets generative AI. Philosophy: Analytics calculates. GenAI explains. Never hallucinate data. Open to full-time roles and internships." />
-
-<br/>
-
-<img src="./assets/h-stack.svg" width="100%" alt="02 — Tech Stack" />
-
-<img src="./assets/stack.svg" width="100%" alt="Power BI, Tableau, Excel, Power Query, DuckDB, Python, Pandas, NumPy, Scikit-learn, XGBoost, Gemini API, Ollama, SQL, PostgreSQL, MySQL, SQLite, FastAPI, Flask, React, TypeScript, JavaScript, Streamlit, Git, Docker, Vercel" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" /><img src="./assets/about.svg" width="100%" alt="Final-year BCA (AI &amp; ML) student at Alliance University, Bengaluru, working where data analytics meets generative AI. Philosophy: Analytics calculates. GenAI explains. Never hallucinate data. Open to full-time roles and internships." /></picture>
 
 <br/>
 
-<img src="./assets/h-projects.svg" width="100%" alt="03 — Featured Projects" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-stack-light.svg" /><img src="./assets/h-stack.svg" width="100%" alt="02 — Tech Stack" /></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" /><img src="./assets/stack.svg" width="100%" alt="Power BI, Tableau, Excel, Power Query, DuckDB, Python, Pandas, NumPy, Scikit-learn, XGBoost, Gemini API, Ollama, SQL, PostgreSQL, MySQL, SQLite, FastAPI, Flask, React, TypeScript, JavaScript, Streamlit, Git, Docker, Vercel" /></picture>
+
+<br/>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-projects-light.svg" /><img src="./assets/h-projects.svg" width="100%" alt="03 — Featured Projects" /></picture>
 
 <p align="center">
-  <a href="https://aquasense-ai-flood-risk-prediction.vercel.app/"><img src="./assets/project-aquasense.svg" width="49%" alt="AquaSense — flood-risk prediction for Bengaluru" /></a>
-  <a href="https://bizlens-sand.vercel.app"><img src="./assets/project-bizlens.svg" width="49%" alt="BizLens — deterministic BI with GenAI narratives" /></a>
+  <a href="https://aquasense-ai-flood-risk-prediction.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-aquasense-light.svg" /><img src="./assets/project-aquasense.svg" width="49%" alt="AquaSense — flood-risk prediction for Bengaluru" /></picture></a>
+  <a href="https://bizlens-sand.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-bizlens-light.svg" /><img src="./assets/project-bizlens.svg" width="49%" alt="BizLens — deterministic BI with GenAI narratives" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://saas-revenue-leakage-auditor.vercel.app"><img src="./assets/project-saas.svg" width="49%" alt="SaaS Revenue Leakage Auditor" /></a>
-  <a href="https://guardian-amber.vercel.app"><img src="./assets/project-guardian.svg" width="49%" alt="Guardian — payment safety" /></a>
+  <a href="https://saas-revenue-leakage-auditor.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-saas-light.svg" /><img src="./assets/project-saas.svg" width="49%" alt="SaaS Revenue Leakage Auditor" /></picture></a>
+  <a href="https://guardian-amber.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-guardian-light.svg" /><img src="./assets/project-guardian.svg" width="49%" alt="Guardian — payment safety" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://duomind-liart.vercel.app/"><img src="./assets/project-duomind.svg" width="49%" alt="DuoMind — decision intelligence" /></a>
-  <a href="https://gen-vs-disc-lab.vercel.app/"><img src="./assets/project-genvsdisc.svg" width="49%" alt="GenVsDisc Lab" /></a>
+  <a href="https://duomind-liart.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-duomind-light.svg" /><img src="./assets/project-duomind.svg" width="49%" alt="DuoMind — decision intelligence" /></picture></a>
+  <a href="https://gen-vs-disc-lab.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-genvsdisc-light.svg" /><img src="./assets/project-genvsdisc.svg" width="49%" alt="GenVsDisc Lab" /></picture></a>
 </p>
 
 <p align="center">
@@ -55,27 +53,25 @@
 
 <br/>
 
-<img src="./assets/h-stats.svg" width="100%" alt="04 — GitHub Activity" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-stats-light.svg" /><img src="./assets/h-stats.svg" width="100%" alt="04 — GitHub Activity" /></picture>
 
 <div align="center">
-  <img src="./assets/stats.svg" width="100%" alt="GitHub contributions, commits, repos, stars and top languages, with a 3D contribution skyline" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=piyushT3003&background=05050a&border=2a2546&border_radius=18&ring=a78bfa&fire=f472b6&currStreakNum=f4f4fb&sideNums=f4f4fb&currStreakLabel=a78bfa&sideLabels=a3a3bd&dates=6b6b86&stroke=2a2546" width="60%" alt="GitHub streak" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" /><img src="./assets/stats.svg" width="100%" alt="GitHub contributions, commits, repos, active days and top languages, with a 3D contribution skyline" /></picture>
 </div>
 
 <br/>
 
-<img src="./assets/h-connect.svg" width="100%" alt="05 — Let's Connect" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/h-connect-light.svg" /><img src="./assets/h-connect.svg" width="100%" alt="05 — Let's Connect" /></picture>
 
 <p align="center">
-  <a href="https://piyush-tandale-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/piyush-tandale-653582128/"><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></a>
-  <a href="mailto:piyushtandale1@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="Email" /></a>
+  <a href="https://piyush-tandale-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/piyush-tandale-653582128/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></picture></a>
+  <a href="mailto:piyushtandale1@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email.svg" width="32%" alt="Email" /></picture></a>
 </p>
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" /></picture>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=piyushT3003&style=flat-square&color=7c3aed&label=profile+views" alt="Profile views" />

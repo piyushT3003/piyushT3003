@@ -1,10 +1,10 @@
 // Generates assets/stats.svg — live GitHub stats with a 3D isometric contribution skyline.
 // Runs daily in GitHub Actions (.github/workflows/stats.yml). Usage: node scripts/stats.mjs [--mock]
 import fs from 'fs';
-import { C, MONO, esc, r1, rot, proj, svgDoc } from './lib.mjs';
+import { C, setTheme, MONO, esc, r1, rot, proj, svgDoc } from './lib.mjs';
 
 const USER = process.env.GH_USER || 'piyushT3003';
-const OUT = new URL('../assets/stats.svg', import.meta.url);
+const OUT = sfx => new URL(`../assets/stats${sfx}.svg`, import.meta.url);
 
 async function fetchData() {
   const token = process.env.GITHUB_TOKEN;
@@ -40,9 +40,9 @@ function mock() {
 function render(d) {
   const W = 1200, H = 440;
   let defs = '', css = '', body = '';
-  defs += `<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120e26"/><stop offset="0.6" stop-color="#07070d"/><stop offset="1" stop-color="${C.bg}"/></linearGradient>
-<radialGradient id="glow" cx="0.75" cy="0.55" r="0.6"><stop offset="0" stop-color="${C.violetD}" stop-opacity="0.35"/><stop offset="1" stop-color="${C.violetD}" stop-opacity="0"/></radialGradient>
-<linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  defs += `<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.dark ? '#120e26' : '#f3efff'}"/><stop offset="0.6" stop-color="${C.dark ? '#07070d' : '#fbfbfe'}"/><stop offset="1" stop-color="${C.bg}"/></linearGradient>
+<radialGradient id="glow" cx="0.75" cy="0.55" r="0.6"><stop offset="0" stop-color="${C.violetD}" stop-opacity="${C.dark ? 0.35 : 0.12}"/><stop offset="1" stop-color="${C.violetD}" stop-opacity="0"/></radialGradient>
+<linearGradient id="num" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${C.hi}"/><stop offset="1" stop-color="${C.quote2}"/></linearGradient>
 <clipPath id="fr"><rect width="${W}" height="${H}" rx="26"/></clipPath>
 <filter id="bl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
   css += `.rise{animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
@@ -67,7 +67,7 @@ function render(d) {
   weeks.forEach((wk, wi) => wk.forEach((c, di) => cells.push({ wi, di, c })));
   const depth = ({ wi, di }) => R3([x0 + wi * cell, 0, z0 + di * cell])[2];
   cells.sort((a, b) => depth(b) - depth(a));
-  const pal = t => t <= 0 ? '#1d1b33' : t < 0.25 ? '#4c1d95' : t < 0.5 ? '#7c3aed' : t < 0.75 ? '#a78bfa' : '#22d3ee';
+  const pal = C.dark ? (t => t < 0.25 ? '#4c1d95' : t < 0.5 ? '#7c3aed' : t < 0.75 ? '#a78bfa' : '#22d3ee') : (t => t < 0.25 ? '#c4b5fd' : t < 0.5 ? '#8b5cf6' : t < 0.75 ? '#6d28d9' : '#0891b2');
   for (const { wi, di, c } of cells) {
     const t = Math.sqrt(c / max), h = -(0.03 + t * 0.4);
     const ax = x0 + wi * cell, az = z0 + di * cell, bx = ax + bw, bz = az + bw;
@@ -91,7 +91,7 @@ function render(d) {
   const stats = [['Commits', d.commits, C.violet], ['Public repos', d.repos, C.cyan], ['Active days', active, C.amber], ['Longest streak', best, C.pink]];
   stats.forEach(([l, v, col], i) => {
     const x = X + (i % 2) * 170, y = 200 + Math.floor(i / 2) * 70;
-    body += `<g class="in" style="animation-delay:${0.2 + i * 0.1}s"><rect x="${x}" y="${y}" width="156" height="58" rx="14" fill="#fff" fill-opacity="0.03" stroke="${col}" stroke-opacity="0.3"/>
+    body += `<g class="in" style="animation-delay:${0.2 + i * 0.1}s"><rect x="${x}" y="${y}" width="156" height="58" rx="14" fill="${C.dark ? '#ffffff' : '#ffffff'}" fill-opacity="${C.dark ? 0.03 : 0.7}" stroke="${col}" stroke-opacity="0.3"/>
 <text x="${x + 16}" y="${y + 28}" font-size="22" font-weight="800" fill="${C.text}">${esc(Number(v).toLocaleString('en-IN'))}</text>
 <text x="${x + 16}" y="${y + 46}" class="mono" font-size="10.5" fill="${col}" letter-spacing="1">${esc(l.toUpperCase())}</text></g>`;
   });
@@ -100,14 +100,14 @@ function render(d) {
   let lx = X; const lw = 326, ly = 358;
   body += `<text class="in mono" x="${X}" y="${ly - 10}" font-size="10.5" fill="${C.dim}" letter-spacing="1.5">TOP LANGUAGES · BY CODE SIZE</text><g class="bar">`;
   top.forEach(l => { const w = Math.max(2, lw * l.size / tot); body += `<rect x="${r1(lx)}" y="${ly}" width="${r1(w)}" height="9" fill="${l.color}"/>`; lx += w; });
-  body += `</g><rect x="${X}" y="${ly}" width="${lw}" height="9" rx="4.5" fill="none" stroke="#000" stroke-opacity="0.3"/>`;
+  body += `</g><rect x="${X}" y="${ly}" width="${lw}" height="9" rx="4.5" fill="none" stroke="${C.shadow}" stroke-opacity="0.2"/>`;
   let gx = X;
   top.forEach(l => { const s = `${l.name} ${Math.round(l.size / tot * 100)}%`; body += `<circle cx="${gx + 4}" cy="${ly + 30}" r="4" fill="${l.color}"/><text x="${gx + 13}" y="${ly + 34}" font-size="11.5" fill="${C.sub}">${esc(s)}</text>`; gx += s.length * 6.4 + 26; });
   body += `<text x="${W - 40}" y="${H - 22}" text-anchor="end" class="mono" font-size="10.5" fill="${C.dim}">updated ${new Date().toISOString().slice(0, 10)}</text>`;
-  body += `</g><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="26" stroke="#fff" stroke-opacity="0.08"/>`;
+  body += `</g><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="26" stroke="${C.line}" stroke-opacity="0.09"/>`;
   return svgDoc(W, H, `<defs>${defs}</defs>${body}`, { title: `${d.total} GitHub contributions in the last year`, css });
 }
 
 const data = process.argv.includes('--mock') ? mock() : await fetchData();
-fs.writeFileSync(OUT, render(data));
+for (const th of ['dark', 'light']) { setTheme(th); fs.writeFileSync(OUT(th === 'light' ? '-light' : ''), render(data)); }
 console.log('wrote stats.svg', data.total, 'contributions');

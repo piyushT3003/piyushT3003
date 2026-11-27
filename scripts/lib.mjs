@@ -1,12 +1,37 @@
 // Shared helpers: 3D projection baked into SMIL frames, design tokens, primitives.
-export const C = {
-  bg: '#05050a', panel: '#0c0c16', panel2: '#11111f',
-  text: '#f4f4fb', sub: '#a3a3bd', dim: '#6b6b86',
+const DARK = {
+  dark: true, bg: '#05050a', panel: '#0c0c16', panel2: '#11111f',
+  text: '#f4f4fb', sub: '#a3a3bd', dim: '#6b6b86', hi: '#ffffff',
   violet: '#a78bfa', violetD: '#7c3aed', cyan: '#22d3ee', pink: '#f472b6',
   amber: '#fbbf24', green: '#34d399', blue: '#60a5fa', red: '#fb7185',
+  line: '#ffffff', cardTop: '#15152a', cardMid: '#0b0b15', cardBot: '#090911',
+  keyTop1: '#1c1c33', keyTop2: '#101020', shadow: '#000000', keyText: '#e8e8f6',
+  btn1: '#1a1a30', btn2: '#0b0b15', footBg: '#1b1038', star: '#ffffff', quote2: '#c4b5fd', glare: '#ffffff',
 };
-export const SANS = "'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif";
-export const MONO = "'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace";
+const LIGHT = {
+  dark: false, bg: '#fbfbfe', panel: '#ffffff', panel2: '#f5f4fc',
+  text: '#13121f', sub: '#4a4a63', dim: '#8a8aa3', hi: '#13121f',
+  violet: '#7c3aed', violetD: '#6d28d9', cyan: '#0891b2', pink: '#db2777',
+  amber: '#d97706', green: '#059669', blue: '#2563eb', red: '#e11d48',
+  line: '#1e1b4b', cardTop: '#ffffff', cardMid: '#faf9ff', cardBot: '#f4f2fd',
+  keyTop1: '#ffffff', keyTop2: '#f2f0fb', shadow: '#3b0764', keyText: '#1f1d33',
+  btn1: '#ffffff', btn2: '#f4f2fd', footBg: '#ede9fe', star: '#7c3aed', quote2: '#7c3aed', glare: '#ffffff',
+};
+export const C = { ...DARK };
+export function setTheme(t) { Object.assign(C, t === 'light' ? LIGHT : DARK); }
+// brand colours that are too pale on light backgrounds get deepened for text
+export function ink(hex) {
+  if (hex === 'TEXT') return C.text;
+  if (C.dark) return hex;
+  const n = parseInt(hex.slice(1), 16); let r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+  const k = lum > 0.55 ? 0.5 : lum > 0.4 ? 0.72 : 1;
+  r = Math.round(r * k); g = Math.round(g * k); b = Math.round(b * k);
+  return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
+}
+export const swatch = hex => (hex === 'TEXT' ? C.text : hex);
+export const SANS = "'PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif";
+export const MONO = "'PMono','JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace";
 
 export const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const r1 = n => Math.round(n * 10) / 10;
@@ -105,9 +130,10 @@ export function wrap(text, maxChars) {
 }
 export const textW = (s, size, k = 0.56) => s.length * size * k;
 
-export function pill(x, y, label, color, { size = 12, h = 24, mono = false } = {}) {
+export function pill(x, y, label, color0, { size = 12, h = 24, mono = false } = {}) {
+  const color = swatch(color0), tc = ink(color0);
   const w = textW(label, size, mono ? 0.62 : 0.58) + 22;
-  return { w, svg: `<g><rect x="${r1(x)}" y="${y}" width="${r1(w)}" height="${h}" rx="${h / 2}" fill="${color}" fill-opacity="0.1" stroke="${color}" stroke-opacity="0.35"/><text x="${r1(x + w / 2)}" y="${y + h / 2 + size * 0.36}" text-anchor="middle" font-size="${size}" fill="${color}" font-family="${mono ? MONO : SANS}" font-weight="600">${esc(label)}</text></g>` };
+  return { w, svg: `<g><rect x="${r1(x)}" y="${y}" width="${r1(w)}" height="${h}" rx="${h / 2}" fill="${color}" fill-opacity="0.1" stroke="${color}" stroke-opacity="0.35"/><text x="${r1(x + w / 2)}" y="${y + h / 2 + size * 0.36}" text-anchor="middle" font-size="${size}" fill="${tc}" font-family="${mono ? MONO : SANS}" font-weight="600">${esc(label)}</text></g>` };
 }
 
 export function svgDoc(w, h, body, { title = '', css = '' } = {}) {
@@ -115,7 +141,8 @@ export function svgDoc(w, h, body, { title = '', css = '' } = {}) {
 <title>${esc(title)}</title>
 <style>
 text{font-family:${SANS}}
-.mono{font-family:${MONO}}
+text[font-weight="800"],text[font-weight="750"]{font-family:'PGrotesk',${SANS}}
+.mono,text.mono{font-family:${MONO}}
 ${css}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
@@ -129,23 +156,24 @@ export function cardFrame(id, x, y, w, h, a, b, { rx = 22, glare = true, delay =
   const seg = per * 0.22;
   return {
     defs: `
-<linearGradient id="${id}bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15152a"/><stop offset="0.55" stop-color="#0b0b15"/><stop offset="1" stop-color="#090911"/></linearGradient>
+<linearGradient id="${id}bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.cardTop}"/><stop offset="0.55" stop-color="${C.cardMid}"/><stop offset="1" stop-color="${C.cardBot}"/></linearGradient>
 <linearGradient id="${id}run" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>
-<radialGradient id="${id}glow" cx="0.85" cy="0.1" r="0.8"><stop offset="0" stop-color="${a}" stop-opacity="0.28"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
+<radialGradient id="${id}glow" cx="0.85" cy="0.1" r="0.8"><stop offset="0" stop-color="${a}" stop-opacity="${C.dark ? 0.28 : 0.14}"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
 <linearGradient id="${id}glare" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="${id}sh" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="12"/></filter>
 <clipPath id="${id}clip"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}"/></clipPath>`,
     css: `
 .${id}run{stroke-dasharray:${r1(seg)} ${r1(per - seg)};animation:${id}run 7s linear infinite;animation-delay:-${delay}s}
 @keyframes ${id}run{to{stroke-dashoffset:-${r1(per)}}}
 .${id}glare{animation:${id}glare 7s ease-in-out infinite;animation-delay:${delay}s}
 @keyframes ${id}glare{0%,55%{transform:translateX(-${w + 300}px) skewX(-20deg)}85%,100%{transform:translateX(${w + 300}px) skewX(-20deg)}}`,
-    under: `
+    under: `${C.dark ? '' : `<rect x="${x + 10}" y="${y + 14}" width="${w - 20}" height="${h - 14}" rx="${rx}" fill="${a}" opacity="0.16" filter="url(#${id}sh)"/>`}
 <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}bg)"/>
 <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="url(#${id}glow)"/>
 <g clip-path="url(#${id}clip)" opacity="0.5">${gridPattern(x, y, w, h, 28)}</g>`,
     over: `
 ${glare ? `<g clip-path="url(#${id}clip)"><rect class="${id}glare" x="${x}" y="${y - 40}" width="160" height="${h + 80}" fill="url(#${id}glare)"/></g>` : ''}
-<rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="${rx}" stroke="#ffffff" stroke-opacity="0.08"/>
+<rect x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="${rx}" stroke="${C.line}" stroke-opacity="${C.dark ? 0.08 : 0.1}"/>
 <rect class="${id}run" x="${x + 0.5}" y="${y + 0.5}" width="${w - 1}" height="${h - 1}" rx="${rx}" stroke="url(#${id}run)" stroke-width="1.6" stroke-linecap="round"/>`,
   };
 }
@@ -153,7 +181,7 @@ export function gridPattern(x, y, w, h, s) {
   let d = '';
   for (let i = x + s; i < x + w; i += s) d += `M${i},${y}V${y + h}`;
   for (let j = y + s; j < y + h; j += s) d += `M${x},${j}H${x + w}`;
-  return `<path d="${d}" stroke="#ffffff" stroke-opacity="0.025"/>`;
+  return `<path d="${d}" stroke="${C.line}" stroke-opacity="${C.dark ? 0.025 : 0.035}"/>`;
 }
 
 // Animated 3D wave mesh (rows+cols polylines), baked frames

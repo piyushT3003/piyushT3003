@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" fill="none" role="img" aria-label="GitHub Activity">
 <title>GitHub Activity</title>
 <style>
-text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
-.mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
+text{font-family:'PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+text[font-weight="800"],text[font-weight="750"]{font-family:'PGrotesk','PInter','Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.mono,text.mono{font-family:'PMono','JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Liberation Mono',monospace}
 
 .beam{animation:beam 4.5s cubic-bezier(.6,0,.4,1) infinite}
 @keyframes beam{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(610px);opacity:0}}
@@ -20,7 +21,7 @@ text{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica 
 <rect x="8" y="14" width="112" height="52" rx="14" fill="#fbbf24" fill-opacity="0.08" stroke="url(#num)" stroke-opacity="0.6"/>
 <text x="64" y="49" text-anchor="middle" class="mono" font-size="24" font-weight="700" fill="url(#num)">04</text>
 <text x="146" y="44" font-size="30" font-weight="750" fill="#f4f4fb" letter-spacing="-0.6">GitHub Activity</text>
-<text x="147" y="70" class="mono" font-size="12.5" fill="#6b6b86" letter-spacing="1.2">LIVE STATS · UPDATED AUTOMATICALLY</text>
+<text x="147" y="70" class="mono" font-size="12.5" fill="#6b6b86" letter-spacing="1.2">LIVE DATA · REFRESHED DAILY</text>
 </g>
 <rect x="450" y="34.5" width="690" height="1.2" fill="url(#ln)"/>
 <g filter="url(#g)"><rect class="beam" x="450" y="33.6" width="80" height="3" rx="1.5" fill="url(#cm)"/></g>
