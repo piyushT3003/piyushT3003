@@ -66,7 +66,7 @@
 <p align="center">
   <a href="https://piyush-tandale-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfolio" /></picture></a>
   <a href="https://www.linkedin.com/in/piyushtandale/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" /><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn" /></picture></a>
-  <a href="mailto:piyushtandale33@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email.svg" width="32%" alt="Email" /></picture></a>
+  <a href="mailto:piyushtandale1@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img src="./assets/btn-email.svg" width="32%" alt="Email" /></picture></a>
 </p>
 
 <br/>
